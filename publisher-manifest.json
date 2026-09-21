@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "517541c9e26f0c52c58530d5",
+  "owner": "dkugxjkxpqg",
+  "repo": "page-e88367d1cea4bf395b584741",
+  "title": "Xeno",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e88367d1cea4bf395b584741",
+      "a": "Xeno",
+      "b": "2027官方最新地址导航",
+      "entity": "Xeno",
+      "brand": "Xeno",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "c3ae808e206bfcdc32daf8c3d678e93092c53a26ac778e4df6082a8f461a1dd5",
+      "content": {
+        "primary_entity": "Xeno",
+        "keyword1": "Xeno",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，完成订阅导入与连接。",
+          "AI_CLIENTS_TITLE": "客户端与设备适配",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，在客户端导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺手",
+          "AI_DESCRIPTION": "，面向需要稳定跨境网络环境的用户，提供基础版、旗舰版与团队版三档套餐。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，并搭载 IPLC 专线游戏加速优化；团队版每月 1000GB 流量、支持 20 台设备，适合多终端协同场景。用户可按设备系统选择对应客户端，导入订阅后即可使用。",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备需求与订阅周期展开。",
+          "AI_FEATURES_TITLE": "Xeno 服务特点",
+          "AI_FEATURE_TEXT_1": "基础版¥15/月、旗舰版¥35/月、团队版¥85/月，三档覆盖不同流量与设备数量需求。",
+          "AI_FEATURE_TITLE_1": "三档套餐按需选",
+          "AI_FEATURE_TEXT_2": "旗舰版支持 5 台设备同时在线，团队版支持 20 台，家庭与多人协作场景均可覆盖。",
+          "AI_FEATURE_TITLE_2": "设备数量匹配场景",
+          "AI_FEATURE_TEXT_3": "按年付享更优价格，基础版¥150/年、旗舰版¥350/年、团队版¥850/年，适合长期使用。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "从选套餐到导入订阅，三步完成配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "Xeno 提供基础版、旗舰版与团队版三档服务，流量从每月 100GB 到 1000GB，设备支持从 3 台到 20 台。旗舰版搭载 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点，用户可按自身终端数量与使用强度选择。",
+          "AI_HERO_SUBTITLE": "三档套餐覆盖多设备跨境加速",
+          "AI_HIGHLIGHT_1": "每月 100GB 极速流量起",
+          "AI_HIGHLIGHT_2": "最多 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "IPLC 专线游戏加速优化",
+          "AI_PLANS_INTRO": "基础版适合轻度个人用户，旗舰版适合流媒体与游戏场景，团队版适合多设备协作。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量与设备数量，在基础版、旗舰版、团队版之间选定合适套餐。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_2": "确认终端系统与设备数量是否在套餐支持范围内，旗舰版支持 5 台，团队版支持 20 台。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅信息，按客户端文档完成配置并连接。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Xeno 多设备加速服务",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Xeno套餐可以中途更换吗？",
+          "AI_FAQ_ANSWER_1": "可以。如需变更套餐，在订阅周期结束后选择新档位即可，月付与年付均支持续费时调整。",
+          "AI_FAQ_QUESTION_2": "设备数量超出套餐限制会怎样？",
+          "AI_FAQ_ANSWER_2": "超出在线设备数量上限时，新设备可能无法建立连接，建议根据常用设备数量选择对应档位，或升级至团队版。",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付价格为月付的十个月费用，相当于节省两个月，适合长期稳定使用的用户；月付更灵活，适合短期需求。",
+          "AI_FAQ_QUESTION_4": "旗舰版的IPLC专线适合什么场景？",
+          "AI_FAQ_ANSWER_4": "IPLC专线针对游戏加速和低延迟场景优化，适合对响应速度敏感的用户，配合全节点流媒体解锁可兼顾日常使用。",
+          "AI_FAQ_QUESTION_5": "团队版支持哪些定制功能？",
+          "AI_FAQ_ANSWER_5": "团队版支持企业定制路由，并提供VIP高带宽节点和专属客户经理服务，适合多设备协作的小型团队。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "rqryz.cn",
+    "host": "rqryz.cn"
+  },
+  "file_hashes": {
+    "index.html": "24991df9539d637fbebee5497baaec585c5e2ff10f8c6ed7dd633b786fb5eefa",
+    "sitemap.xml": "0e364c6dfde975f49e3cd70d28b312d087f3dda276eead386cbf27a2903d9799",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5cb353cd166527b150f92381f0bf8086b80107bdf17f98db46d755e0a8b1a53a",
+    "robots.txt": "890adf7e3150eb0217fa362917fc0d52273e9db5490cdfef7dd75f12fddba41a",
+    "71182464685f1e7531c3fc874eec80cd.txt": "b66b15f0d8026e019864076582f232df1e26fd7f27fd71934352395778eacdfb"
+  },
+  "revision": "5829cc11265567b6545dc467f7566a750dafe55de76719df101781007553f718"
+}
